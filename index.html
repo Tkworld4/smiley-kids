@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nanny World — Gentle Care Nationwide</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Floating WhatsApp button -->
+  <a id="whatsappBtn" class="whatsapp-btn" href="https://wa.me/254112431870" target="_blank" rel="noopener">
+    <img src="whatsapp-icon.svg" alt="WhatsApp" />
+    Chat on WhatsApp
+  </a>
+
+  <!-- Header / Hero -->
+  <header class="hero">
+    <div class="hero-inner">
+      <h1>NANNY WORLD</h1>
+      <p class="tagline">Because every child deserves gentle, loving care.</p>
+      <div class="hero-cta">
+        <a href="#services" class="btn">Our Services</a>
+        <a href="#booking" class="btn btn-ghost">Book a Nanny</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- About Us -->
+  <main>
+    <section id="about" class="panel about">
+      <h2>About Nanny World</h2>
+      <div class="about-content">
+        <p>
+          Nanny World is a nationwide nanny placement and childcare service dedicated to matching families with
+          carefully screened, compassionate, and professional nannies. Founded from a deep belief that every child
+          needs a safe and nurturing environment, our mission is to connect households with caregivers who understand
+          child development, practice gentle guidance, and respect the family's values.
+        </p>
+
+        <p>
+          We conduct thorough interviews, background checks, and reference verifications for each candidate. Our
+          team trains nannies in basic first aid, child safety, nutrition, and age-appropriate activities — ensuring
+          peace of mind for parents while children flourish emotionally, physically, and socially.
+        </p>
+
+        <p>
+          Whether you need full-time support, part-time help, babysitting for evenings, after-school care, or
+          live-in nannies, Nanny World provides flexible solutions, personalized matches, and ongoing support to
+          sustain a long-term, trusting relationship between the family and caregiver.
+        </p>
+
+        <p>
+          We serve families across the country, focusing on quality matches, transparent communication, and
+          consistent follow-up. Our values are safety, kindness, professionalism, and respect — because your child's
+          care deserves nothing less.
+        </p>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="panel services">
+      <h2>Services We Offer</h2>
+      <div class="services-grid">
+        <article class="service">
+          <h3>Full-time Nannies</h3>
+          <p>Experienced nannies who integrate into your daily routine, support child development, and provide
+            consistent daily care.</p>
+        </article>
+
+        <article class="service">
+          <h3>Part-time Nannies</h3>
+          <p>Flexible schedules for families who need reliable support for specific days or hours per week.</p>
+        </article>
+
+        <article class="service">
+          <h3>Babysitting & Night Care</h3>
+          <p>Trusted babysitters for evenings, events, or overnight stays — carefully screened for short-term needs.</p>
+        </article>
+
+        <article class="service">
+          <h3>After-school Care</h3>
+          <p>Homework help, healthy snacks, enrichment activities, and safe transportation coordination after school.</p>
+        </article>
+
+        <article class="service">
+          <h3>Live-in Nannies</h3>
+          <p>Full-time live-in caregivers for households that prefer a round-the-clock presence and continuity of care.</p>
+        </article>
+
+        <article class="service">
+          <h3>Special Needs & Tailored Matches</h3>
+          <p>We work with families to find nannies who have experience or training in specific care requirements.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Booking form -->
+    <section id="booking" class="panel booking">
+      <h2>Request a Nanny / Enquiry</h2>
+      <p class="lead">Fill this short form and we will contact you within 24 hours to discuss the perfect match.</p>
+
+      <!-- FormSubmit integration -->
+      <form id="bookingForm" action="https://formsubmit.co/tonykamande234@gmail.com" method="POST" autocomplete="on">
+        <!-- FormSubmit hidden fields -->
+        <input type="hidden" name="_subject" value="Nanny World - New Booking Request">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="thankyou.html">
+
+        <label for="parentName">Parent / Guardian Name <span class="req">*</span></label>
+        <input id="parentName" name="Parent/Guardian Name" type="text" placeholder="Full name" required>
+
+        <label for="phone">Phone Number <span class="req">*</span></label>
+        <input id="phone" name="Phone" type="tel" placeholder="0752 4xx xxxx" required>
+
+        <label for="email">Email Address</label>
+        <input id="email" name="Email" type="email" placeholder="you@example.com">
+
+        <label for="location">Location (city / estate) <span class="req">*</span></label>
+        <input id="location" name="Location" type="text" placeholder="e.g., Nairobi, Westlands" required>
+
+        <label for="serviceType">Service Type <span class="req">*</span></label>
+        <select id="serviceType" name="Service Type" required>
+          <option value="">Choose a service</option>
+          <option>Full-time Nanny</option>
+          <option>Part-time Nanny</option>
+          <option>Babysitting</option>
+          <option>After-school Care</option>
+          <option>Live-in Nanny</option>
+          <option>Special Needs / Tailored Match</option>
+        </select>
+
+        <label for="startDate">Preferred Start Date</label>
+        <input id="startDate" name="Preferred Start Date" type="date">
+
+        <label for="desc">Describe the kind of nanny you want (experience, languages, ages comfortable with, etc.)</label>
+        <textarea id="desc" name="Nanny Description" placeholder="E.g., 3+ years experience, infant care, speaks English & Kiswahili..." required></textarea>
+
+        <button type="submit" class="btn btn-primary">Submit Request</button>
+      </form>
+      <p class="small-note">We will send booking confirmations and follow-ups to <strong>tonykamande234@gmail.com</strong>.</p>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="panel contact">
+      <h2>Contact Us</h2>
+      <p>Phone: <a href="tel:0752418184">0752418184</a></p>
+      <p>Email: <a href="mailto:tonykamande234@gmail.com">tonykamande234@gmail.com</a></p>
+      <p>WhatsApp: <a href="https://wa.me/254112431870" target="_blank" rel="noopener">Chat with us</a></p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; <span id="year"></span> Nanny World — Nationwide. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
